@@ -1,0 +1,34 @@
+#include <stdio.h>
+
+int main() {
+    // Constantes para movimentos
+    const int bispoMov = 5;
+    const int torreMov = 5;
+    const int rainhaMov = 8;
+
+    printf("=== Movimentação das Peças - Nível Novato ===\n\n");
+
+    // Bispo: 5 casas na diagonal superior direita
+    printf("Bispo:\n");
+    for (int i = 0; i < bispoMov; i++) {
+        printf("Cima\n");
+        printf("Direita\n");
+    }
+    printf("\n");
+
+    // Torre: 5 casas para a direita
+    printf("Torre:\n");
+    for (int i = 0; i < torreMov; i++) {
+        printf("Direita\n");
+    }
+    printf("\n");
+
+    // Rainha: 8 casas para a esquerda
+    printf("Rainha:\n");
+    for (int i = 0; i < rainhaMov; i++) {
+        printf("Esquerda\n");
+    }
+    printf("\n");
+
+    return 0;
+}
